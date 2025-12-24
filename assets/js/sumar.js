@@ -10,7 +10,6 @@ class Sumatoria{
     let acumulador = 0;
     for(let i = 1; i <= this.base; i++){
       acumulador = acumulador + i;
-      console.log(acumulador)
     }
     this.base = this.base + 1;
     console.log(`Resultado ${acumulador}`);
